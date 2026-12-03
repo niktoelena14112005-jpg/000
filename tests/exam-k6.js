@@ -12,7 +12,7 @@ export const options = {
 };
 
 export default function () {
-  const res = http.get('https://derevo-portal.ru/');
+  const res = http.get('https://niktoelena14112005-jpg.github.io/render-calc/');
 
   check(res, {
     'статус ответа 200 OK': (r) => r.status === 200,
